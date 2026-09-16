@@ -9,9 +9,6 @@
 
 - 🎓 **Status:** First-year Computer Science student.
 - 🌱 **Learning:** Basics of Programming & Cybersecurity.
-- ✍️ **Blog:** Writing about my development journey on[Zenn](https://zenn.dev/fine_dev).
-<br>(日々の開発ログや、セキュリティ交流会の体験談などを発信しています！)
-<br>※あまりにも実話ベースなので知り合いはzennの記事を見ないでください😑
 
 ## 🚀 Featured Project
 - 📊 **[corporate-financial-analysis](https://github.com/fine-devlog/corporate-financial-analysis)**
